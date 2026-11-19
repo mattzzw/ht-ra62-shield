@@ -1,6 +1,6 @@
 # LoRa shield for RPi
 
-This is the most basic LoRa shield for the RPi using the SX1262 based module HT-RA62.
+This is the most basic LoRa shield for the RPi using the SX1262 based module HT-RA62. It works fine e.g. with the [OpenHop Repeater](https://github.com/openhop-dev/openhop_repeater).
 
 Upload the latest gerber zip file to a manufacturer of your choice (jlcpcb, aisler, ...), spend a few bucks, wait a few days and enjoy.
 HT-RA62 are available on Aliexpress for a few bucks each and easy to solder.
@@ -20,7 +20,7 @@ SCK  --> GPIO11
 BUSY --> GPIO20
 ```
 
-Use this e.g. with pyMC and add these lines to the config file:
+Use this e.g. with [OpneHop Repeater](https://github.com/openhop-dev/openhop_repeater) and add these lines to the config file:
 
 ```
 use_dio3_tcxo=true
